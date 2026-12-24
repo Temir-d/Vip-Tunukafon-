@@ -1,54 +1,107 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="VIP TUNUKAFON — современные металлические потолки, декоративные панели и навесы.">
-<title>VIP TUNUKAFON — Металлические потолки</title>
+<title>VIP TUNUKAFON | Потолки 2026</title>
 <style>
-:root{--ink:#17202a;--muted:#647080;--gold:#b68a45;--paper:#f7f8fa;--white:#fff}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
-header{background:#fff;border-bottom:1px solid #e7e9ed;position:sticky;top:0;z-index:2}
-.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-weight:800;letter-spacing:1.8px}.logo span{color:var(--gold)}
-nav a{color:var(--ink);text-decoration:none;margin-left:22px;font-size:14px}
-.hero{background:linear-gradient(110deg,rgba(10,17,25,.84),rgba(10,17,25,.25)),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff}
-.hero-inner{max-width:1120px;margin:auto;padding:105px 22px 112px}
-.kicker{color:#e7c58e;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}
-h1{font-size:clamp(38px,7vw,70px);line-height:1.05;max-width:720px;margin:16px 0}
-.hero p{max-width:580px;color:#f0f2f4;font-size:18px}
-.btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;padding:13px 22px;border-radius:5px;font-weight:bold;margin-top:14px}
-section{max-width:1120px;margin:auto;padding:70px 22px}
-h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px}
-.intro{color:var(--muted);max-width:680px;margin:0 0 30px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:#fff;border:1px solid #e7e9ed;border-radius:12px;overflow:hidden}
-.card .visual{height:190px;background:linear-gradient(135deg,#1d2630,#59616b 45%,#c4a16a);position:relative;overflow:hidden}
-.visual:before{content:"";position:absolute;inset:18px;background:repeating-linear-gradient(45deg,transparent 0 24px,rgba(255,255,255,.7) 25px 28px),repeating-linear-gradient(-45deg,transparent 0 24px,rgba(215,183,130,.8) 25px 28px);opacity:.7}
-.visual.light{background:linear-gradient(135deg,#f2f3f4,#aeb7c0)}
-.visual.gold{background:linear-gradient(135deg,#171c22,#9a7139)}
-.card h3{margin:16px 18px 5px}.card p{margin:0 18px 18px;color:var(--muted);font-size:14px}
-.services{background:#fff;border-top:1px solid #e7e9ed;border-bottom:1px solid #e7e9ed}
-.service-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.service{padding:22px;border:1px solid #e7e9ed;border-radius:10px}
-.service b{display:block;margin-bottom:6px}
-.contact{background:#17202a;color:#fff;border-radius:16px;padding:38px}
-.contact p{color:#d8dee6}.contact .btn{margin-right:10px}
-footer{text-align:center;padding:28px;color:var(--muted);font-size:13px}
-@media(max-width:700px){nav{display:none}.cards,.service-list{grid-template-columns:1fr}.hero-inner{padding:75px 22px}.card .visual{height:210px}}
+*{box-sizing:border-box}
+body{margin:0;background:#111;color:#fff;font-family:Arial,sans-serif}
+header{text-align:center;padding:24px;background:#080808;border-bottom:2px solid #d5ad58}
+header h1{color:#eac879;letter-spacing:3px;margin:0}
+header p{color:#ddd}
+.hero{text-align:center;padding:65px 18px;background:linear-gradient(130deg,#17120b,#493516,#111)}
+.hero h2{font-size:30px;color:#f5d58c}
+.hero p{line-height:1.7}
+.btn{display:inline-block;background:#d5ad58;color:#17110a;padding:13px 24px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:15px}
+section{max-width:1150px;margin:auto;padding:35px 16px}
+.title{text-align:center;color:#eac879;margin-bottom:25px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#211b12;border:1px solid #a78342;border-radius:12px;overflow:hidden}
+.card img{width:100%;height:230px;object-fit:cover;display:block}
+.card h3{color:#f2d18a;padding:0 14px}
+.card p{padding:0 14px 14px;color:#ddd}
+.contact{text-align:center;background:#211a0e;padding:25px;border-radius:14px}
+.qr{display:inline-block;background:#fff;padding:10px;margin:10px;border-radius:8px}
+.qr img{width:160px;height:160px;display:block}
+footer{text-align:center;padding:22px;color:#aaa;background:#080808}
 </style>
 </head>
 <body>
-<header><div class="nav"><div class="logo">VIP <span>TUNUKAFON</span></div><nav><a href="#works">Работы</a><a href="#services">Услуги</a><a href="#contact">Контакты</a></nav></div></header>
-<main>
-<div class="hero"><div class="hero-inner"><div class="kicker">Современные металлические потолки</div><h1>Стиль, который заметен с первого взгляда</h1><p>Декоративные металлические потолки и панели для навесов, террас и входных групп. Подберём красивое решение для вашего пространства.</p><a class="btn" href="https://wa.me/992921007706">Написать в WhatsApp</a></div></div>
-<section id="works"><h2>Наши направления</h2><p class="intro">Идеи оформления VIP TUNUKAFON. Фотографии реальных выполненных объектов можно добавить в эту галерею отдельно.</p>
-<div class="cards">
-<article class="card"><div class="visual"></div><h3>Геометрические панели</h3><p>Чёткие линии и выразительный современный рисунок.</p></article>
-<article class="card"><div class="visual light"></div><h3>Светлые металлические потолки</h3><p>Лёгкий аккуратный вид для террас и навесов.</p></article>
-<article class="card"><div class="visual gold"></div><h3>Декоративные узоры</h3><p>Контрастные детали и премиальные акценты.</p></article>
-</div></section>
-<div class="services" id="services"><section><h2>Услуги</h2><p class="intro">Помогаем выбрать дизайн и оформить потолочное пространство в едином стиле.</p><div class="service-list"><div class="service"><b>Подбор фасона</b><span>Поможем выбрать рисунок и сочетание цветов.</span></div><div class="service"><b>Металлические потолки</b><span>Современные декоративные решения для навесов и террас.</span></div><div class="service"><b>Консультация</b><span>Обсудим задачу и ответим на вопросы в WhatsApp.</span></div></div></section></div>
-<section id="contact"><div class="contact"><div class="kicker">Свяжитесь с нами</div><h2>VIP TUNUKAFON</h2><p>WhatsApp: +992 921 007 706</p><a class="btn" href="https://wa.me/992921007706">Открыть WhatsApp</a><a class="btn" href="tel:+992921007706">Позвонить</a></div></section>
-</main><footer>© 2026 VIP TUNUKAFON. Все права защищены.</footer>
-</body></html>
+
+<header>
+<h1>VIP TUNUKAFON</h1>
+<p>Металлические потолки • Узбекский стиль</p>
+</header>
+
+<div class="hero">
+<h2>Роскошные потолки 2026</h2>
+<p>Красивые металлические фасоны для вашего дома</p>
+<a class="btn" href="#gallery">Смотреть фасоны</a>
+</div>
+
+<section id="gallery">
+<h2 class="title">НАШИ ФАСОНЫ</h2>
+<div class="gallery">
+
+<div class="card">
+<img src="https://frankfurt.apollo.olxcdn.com/v1/files/q0a6vw7ppsxg-UZ/image%3Bs%3D1800x1800" alt="Золотистый потолок ромбы">
+<h3>1. Золотистые ромбы</h3>
+<p>Главный премиум-фасон.</p>
+</div>
+
+<div class="card">
+<img src="https://files.somon.tj/media/cache1/ac/d0/acd068c9b836b71d1427d3b0cf0c60e3.jpg" alt="Узбекский золотой орнамент">
+<h3>2. Узбекский орнамент</h3>
+<p>Золотые узоры и восточная красота.</p>
+</div>
+
+<div class="card">
+<img src="https://bigfoto.name/uploads/posts/2022-11/1669334190_13-bigfoto-name-p-tunukafon-14.jpg" alt="Геометрический тунукафон">
+<h3>3. Геометрический фасон</h3>
+<p>Современная металлическая отделка.</p>
+</div>
+
+<div class="card">
+<img src="https://files.somon.tj/media/cache1/69/83/6983f395d5f0a0d68b0f1447fdd3fda5.jpg" alt="Потолок с цветочными элементами">
+<h3>4. Цветочный узор</h3>
+<p>Красивые декоративные элементы.</p>
+</div>
+
+<div class="card">
+<img src="https://bigfoto.name/uploads/posts/2022-11/1669334211_7-bigfoto-name-p-tunukafon-8.jpg" alt="Светлый потолок с орнаментом">
+<h3>5. Светлый премиум</h3>
+<p>Светлые панели и декоративная сетка.</p>
+</div>
+
+<div class="card">
+<img src="https://idei.club/raznoe/uploads/posts/2023-05/1685508800_idei-club-p-tunukafon-potolok-instagram-5.jpg" alt="Круглый потолок с подсветкой">
+<h3>6. Круглый орнамент</h3>
+<p>Декоративный потолок с подсветкой.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<div class="contact">
+<h2 class="title">VIP TUNUKAFON</h2>
+<p>Свяжитесь с нами через WhatsApp</p>
+<a class="btn" href="https://wa.me/992921007706">Написать в WhatsApp</a>
+
+<h3>QR-код WhatsApp</h3>
+<div class="qr">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fwa.me%2F992921007706" alt="QR WhatsApp">
+</div>
+
+<h3>QR-код сайта</h3>
+<div class="qr">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fvip-tunukafon.onrender.com%2F" alt="QR сайта">
+</div>
+</div>
+</section>
+
+<footer>© 2026 VIP TUNUKAFON</footer>
+</body>
+</html>
